@@ -14,7 +14,6 @@ Backend Developer from India focused on building scalable APIs, authentication s
 
 </p>
 
-## Projects
 
 <p>
 
@@ -23,7 +22,7 @@ Backend Developer from India focused on building scalable APIs, authentication s
 <p>
 
 [![WhatsApp AI Shopkeeper](https://img.shields.io/badge/WhatsApp%20AI%20Shopkeeper-Python%20%7C%20AI%20Assistant-2563EB?style=for-the-badge&logo=whatsapp&logoColor=white)](https://github.com/khr7585/whatsapp-ai-shopkeeper) <br/>
-[![KHR E-Commerce](https://img.shields.io/badge/KHR%20E--Commerce-E--Commerce%20Platform-0F172A?style=for-the-badge&logo=shopify&logoColor=white)](https://github.com/khr7585/khr-ecommerce)
+[![KHR E-Commerce](https://img.shields.io/badge/KHR%20E--Commerce-E--Commerce%20Platform-0F172A?style=for-the-badge&logo=shopify&logoColor=white)](https://github.com/khr7585/khr-fashions-ecommerce)
 
 </p>
 
@@ -39,19 +38,16 @@ Backend Developer from India focused on building scalable APIs, authentication s
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white)
 ![Express](https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=fff)
-
-<!-- ![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=fff) -->
-<!-- ![BullMQ](https://img.shields.io/badge/BullMQ-F6B93B?style=for-the-badge) -->
-
 ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=fff)
-
-<!-- ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=fff) -->
-
 ![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=000)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=fff)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=fff)
 ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
 ![OpenAPI](https://img.shields.io/badge/OpenAPI-6BA539?style=for-the-badge&logo=openapiinitiative&logoColor=white)
+
+<!-- ![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=fff) -->
+<!-- ![BullMQ](https://img.shields.io/badge/BullMQ-F6B93B?style=for-the-badge) -->
+<!-- ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=fff) -->
 
 </p>
 
