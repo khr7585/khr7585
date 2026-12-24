@@ -5,7 +5,7 @@
 <h1>Hi 👋 I'm Hemanth Reddy</h1>
 
 <p>
-Backend Developer from India focused on building scalable APIs, authentication systems, payment infrastructure, and backend services using Node.js, PostgreSQL, Redis, and Docker.
+Final-year Computer Science Engineering student | Full Stack Developer | Exploring AI & Generative AI | Passionate about building real-world projects and learning new technologies.
 </p>
 
 <p>
@@ -21,9 +21,9 @@ Backend Developer from India focused on building scalable APIs, authentication s
 
 <p>
 
-[![WhatsApp AI Shopkeeper](https://img.shields.io/badge/WhatsApp%20AI%20Shopkeeper-Python%20%7C%20AI%20Assistant-2563EB?style=for-the-badge&logo=whatsapp&logoColor=white)](https://github.com/khr7585/whatsapp-ai-shopkeeper) <br/>
-[![KHR E-Commerce](https://img.shields.io/badge/KHR%20E--Commerce-E--Commerce%20Platform-0F172A?style=for-the-badge&logo=shopify&logoColor=white)](https://github.com/khr7585/khr-fashions-ecommerce)
+[![WhatsApp AI Shopkeeper](https://img.shields.io/badge/WhatsApp_AI_Shopkeeper-Python_%7C_AI_Assistant-2563EB?style=for-the-badge&logo=whatsapp&logoColor=white)](https://github.com/khr7585/whatsapp-ai-shopkeeper)
 
+[![KHR E-Commerce](https://img.shields.io/badge/KHR_E--Commerce-E--Commerce_Platform-0F172A?style=for-the-badge&logo=shopify&logoColor=white)](https://github.com/khr7585/khr-fashions-ecommerce)
 </p>
 
 </p>
