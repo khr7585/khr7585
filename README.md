@@ -5,7 +5,7 @@
 <h1>Hi 👋 I'm Hemanth Reddy</h1>
 
 <p>
-Final-year Computer Science Engineering student | Full Stack Developer | Exploring AI & Generative AI | Passionate about building real-world projects and learning new technologies.
+Software Developer | Python, FastAPI, React, Node.js, MongoDB | Final-Year CSE | Open to Entry-Level Roles
 </p>
 
 <p>
