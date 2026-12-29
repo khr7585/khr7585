@@ -51,7 +51,7 @@ Software Developer | Python, FastAPI, React, Node.js, MongoDB | Final-Year CSE |
 
 </p>
 
-<p align="center">
+<!-- <p align="center">
   <a href="https://github.com/khr7585">
     <img height="180em" alt="Hemanth's GitHub stats" src="https://github-readme-stats.vercel.app/api?username=khr7585&show_icons=true&hide_border=true&theme=transparent" />
 <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=khr7585&hide_border=true&layout=compact&theme=transparent" />
@@ -61,7 +61,7 @@ Software Developer | Python, FastAPI, React, Node.js, MongoDB | Final-Year CSE |
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=khr7585&theme=transparent&hide_border=true&date_format=j%20M%5B%20Y%5D&stroke=36BCF7&ring=36BCF7&fire=36BCF7&currStreakLabel=36BCF7" alt="GitHub Streak Stats" />
 </p>
-<br/>
+<br/> -->
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/khr7585/khr7585/output/github-contribution-grid-snake-Dark.svg">
